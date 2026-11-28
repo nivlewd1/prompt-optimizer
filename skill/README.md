@@ -1,6 +1,6 @@
 # Claude Code Skills
 
-Twelve free skills for Claude Code. Each one is a single `SKILL.md` that Claude loads when your request matches its description. No account, no signup, no API key, no install step. MIT licensed (see [`LICENSE`](./LICENSE)).
+Thirteen free skills for Claude Code. Each one is a single `SKILL.md` that Claude loads when your request matches its description. No account, no signup, no API key, no install step. MIT licensed (see [`LICENSE`](./LICENSE)).
 
 ## Install a skill
 
@@ -23,6 +23,7 @@ Twelve free skills for Claude Code. Each one is a single `SKILL.md` that Claude 
 | [`prompt-evaluation-engineer`](./prompt-evaluation-engineer/SKILL.md) | Turns prompts into reproducible evaluation protocols: contracts, test matrices, deterministic checks before rubrics. |
 | [`prompt-injection-guard`](./prompt-injection-guard/SKILL.md) | A structured protocol for detecting and responding to prompt injection in LLM applications. |
 | [`prompt-optimizer`](./prompt-optimizer/SKILL.md) | The platform's optimization methodology: classify the prompt, assess sophistication, optimize, and preserve technical parameters. |
+| [`regression-eval-miner`](./regression-eval-miner/SKILL.md) | Turns a repository's own prompt failures (issues, PRs, commits, incident notes) into draft regression eval cases, each quoting its source verbatim and verified against it. |
 | [`subagent-dispatch-economics`](./subagent-dispatch-economics/SKILL.md) | Decides whether delegating work to a subagent is worth its cost, and picks the right agent shape. |
 
 ## Generate one for your own domain
