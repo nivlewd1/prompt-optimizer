@@ -1,6 +1,6 @@
 # Claude Code Skills
 
-Thirteen free skills for Claude Code. Each one is a single `SKILL.md` that Claude loads when your request matches its description. No account, no signup, no API key, no install step. MIT licensed (see [`LICENSE`](./LICENSE)).
+Fourteen free skills for Claude Code. Each one is a single `SKILL.md` that Claude loads when your request matches its description. No account, no signup, no API key, no install step. MIT licensed (see [`LICENSE`](./LICENSE)).
 
 ## Install a skill
 
@@ -14,6 +14,7 @@ Thirteen free skills for Claude Code. Each one is a single `SKILL.md` that Claud
 |---|---|
 | [`agent-prompt-architect`](./agent-prompt-architect/SKILL.md) | Architects the system prompt, context budget, and tool contract of an AI agent as one system. |
 | [`ambition-calibrator`](./ambition-calibrator/SKILL.md) | Decides whether a task should be made more ambitious, then rewrites it deeper rather than bigger: goal ladder, raw inputs and methods, borrowed fields, and a judge other than the model. |
+| [`code-mode-token-triage`](./code-mode-token-triage/SKILL.md) | Decides whether Claude Code's experimental Code Mode is worth turning on for a task, cites only measured results, and gives a paired-run method to measure your own. |
 | [`context-cartographer`](./context-cartographer/SKILL.md) | Assembles high-signal repository context before non-trivial implementation, debugging, or review work. |
 | [`context-drift-auditor`](./context-drift-auditor/SKILL.md) | Audits whether a prompt or agent run has drifted from its original contract across turns, retrieved sources, edits, and decisions. |
 | [`done-means-checkable`](./done-means-checkable/SKILL.md) | Writes acceptance criteria before work that has no tests, runs a judge other than the model, and lists what stayed unverified. |
