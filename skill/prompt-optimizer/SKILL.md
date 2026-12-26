@@ -1,6 +1,6 @@
 ---
 name: prompt-optimizer
-description: This skill helps Claude optimize user prompts for clarity, technical accuracy, and effectiveness before sending them to an AI system.
+description: This skill helps Claude optimize user prompts for clarity, technical accuracy, and effectiveness before sending them to an AI system. Use when the user asks to improve, optimize, refine, or rewrite a prompt.
 ---
 
 # Optimize User Prompts for AI Systems

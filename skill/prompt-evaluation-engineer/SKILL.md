@@ -1,6 +1,6 @@
 ---
 name: prompt-evaluation-engineer
-description: This skill helps Claude evaluate AI prompts by defining evaluation contracts, building test matrices, and analyzing outputs for quality assurance.
+description: This skill helps Claude evaluate AI prompts by defining evaluation contracts, building test matrices, and analyzing outputs for quality assurance. Use when the user asks to evaluate, test, benchmark, or compare an AI prompt.
 ---
 
 # Prompt Evaluation Engineering
