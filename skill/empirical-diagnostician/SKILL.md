@@ -1,6 +1,6 @@
 ---
 name: empirical-diagnostician
-description: This skill helps Claude perform evidence-based debugging and empirical diagnosis to identify root causes of coding issues systematically.
+description: This skill helps Claude perform evidence-based debugging and empirical diagnosis to identify root causes of coding issues systematically. Use when debugging a software error, test failure, crash, or unexpected behavior.
 ---
 
 # Empirical Diagnosis and Evidence-Based Debugging
