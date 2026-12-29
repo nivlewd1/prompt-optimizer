@@ -1,6 +1,6 @@
 ---
 name: "notes-to-draft"
-description: "Notes-to-Draft Skill. When a user hands over rough notes, bullets, a transcript, or a voice memo and asks for a post, article, email, or update, this skill will turn those inputs into a polished draft without fabricating details about the user."
+description: "Turns rough notes into a post without inventing details about the user, and checks an existing draft against the user's notes. Use when the user hands over notes, bullets, a transcript or a voice memo and asks for a post, article, email or update, or hands over notes plus a draft or post and asks to check it, fix it, compare it with the notes or remove what is made up. Not for writing from a bare topic with no notes."
 ---
 
 # Notes-to-Draft Skill
