@@ -12,7 +12,7 @@ Copy [`SKILL.md`](./SKILL.md) to `.claude/skills/notes-to-draft/SKILL.md` in you
 - "Turn this voice memo into an update for the team."
 - "Here are my notes and a draft. Check the draft."
 
-Answer the questions in a few words, or reply "skip".
+Answer the questions in full sentences, and say when you're not sure. Or reply "skip".
 
 ## What was tested
 
@@ -27,6 +27,12 @@ Answer the questions in a few words, or reply "skip".
 The answers make the post better. The skill asks for them and keeps the model from inventing the rest.
 
 Limits: The notes and answers were AI-written test data, not from real users, and an AI did the judging. In this test the skill was pasted above the notes. It checks a post against what you told it, not whether that is true.
+
+### Short or full-sentence answers
+
+Three more tests gave the skill the same facts two ways, 170 posts each. With answers of a few words, 72 details in the posts went beyond what the person meant. With full sentences, 27 did. Most were small misreadings or a lost "I think", not made-up events. That is why the skill now asks for full sentences. The request was added after the tests above, and we don't know how often people follow it.
+
+The check misses some of these, so "Removed: Nothing" doesn't mean the post is clean. Read it once before you use it.
 
 ### Installed in Claude Code
 
