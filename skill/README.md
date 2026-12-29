@@ -1,6 +1,6 @@
 # Claude Code Skills
 
-Fourteen free skills for Claude Code. Each one is a single `SKILL.md` that Claude loads when your request matches its description. No account, no signup, no API key, no install step. MIT licensed (see [`LICENSE`](./LICENSE)).
+Fifteen free skills for Claude Code. Each one is a single `SKILL.md` that Claude loads when your request matches its description. No account, no signup, no API key, no install step. MIT licensed (see [`LICENSE`](./LICENSE)).
 
 ## Install a skill
 
@@ -20,6 +20,7 @@ Fourteen free skills for Claude Code. Each one is a single `SKILL.md` that Claud
 | [`done-means-checkable`](./done-means-checkable/SKILL.md) | Writes acceptance criteria before work that has no tests, runs a judge other than the model, and lists what stayed unverified. |
 | [`empirical-diagnostician`](./empirical-diagnostician/SKILL.md) | Evidence-based debugging: log extraction first, a hypothesis matrix for anything complex, and a root-cause contract before any edit. |
 | [`eval-suite-auditor`](./eval-suite-auditor/SKILL.md) | Audits an existing evaluation pipeline (LLM judges, assertions, scorers, gates) for silent failure by probing it, not by reading the code. |
+| [`notes-to-draft`](./notes-to-draft/SKILL.md) | Asks up to three questions, writes a post from your notes and answers, and removes anything about you that neither one supports. |
 | [`prompt-complexity-triage`](./prompt-complexity-triage/SKILL.md) | Decides how much a prompt needs to change before rewriting it, then applies only the moves for that tier. |
 | [`prompt-evaluation-engineer`](./prompt-evaluation-engineer/SKILL.md) | Turns prompts into reproducible evaluation protocols: contracts, test matrices, deterministic checks before rubrics. |
 | [`prompt-injection-guard`](./prompt-injection-guard/SKILL.md) | A structured protocol for detecting and responding to prompt injection in LLM applications. |
