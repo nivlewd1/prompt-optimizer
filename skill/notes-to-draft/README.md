@@ -26,7 +26,7 @@ Answer the questions in a few words, or reply "skip".
 
 The answers make the post better. The skill asks for them and keeps the model from inventing the rest.
 
-Limits: Claude wrote the test notes, played the person answering, and did the judging. The skill was pasted above the notes, so whether Claude Code triggers it by itself was not tested. Replying "skip" and handing over a finished draft were not tested in this version. It checks a post against what you told it, not whether that is true.
+Limits: The notes and answers were AI-written test data, not from real users, and an AI did the judging. The skill was pasted above the notes, so whether Claude Code triggers it by itself was not tested. Replying "skip" and handing over a finished draft were not tested in this version. It checks a post against what you told it, not whether that is true.
 
 ## Related
 
